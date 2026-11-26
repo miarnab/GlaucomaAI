@@ -1,0 +1,9 @@
+2026-08-06 09:38:38.245 Uvicorn server started on 127.0.0.1:8501
+C:\Users\mitra\Desktop\glaucoma-ai\.venv\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mitra\Desktop\glaucoma-ai\.venv\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+2026-08-06 09:40:23.490 The `use_column_width` parameter has been deprecated and will be removed in a future release. Please utilize the `width` parameter instead.
+2026-08-06 09:41:19.541 The `use_column_width` parameter has been deprecated and will be removed in a future release. Please utilize the `width` parameter instead.
+2026-08-06 09:41:34.218 The `use_column_width` parameter has been deprecated and will be removed in a future release. Please utilize the `width` parameter instead.
+2026-08-06 09:41:46.606 The `use_column_width` parameter has been deprecated and will be removed in a future release. Please utilize the `width` parameter instead.
